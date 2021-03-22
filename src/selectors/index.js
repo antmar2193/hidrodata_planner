@@ -16,6 +16,7 @@ const AppSelectors = {
 
     recentlyAddedWayPoint: (state) => {
         let wp = state.wayPoints;
+        console.log("wp", wp)
         if (wp.length > 0) {
             return wp[wp.length - 1];
         }
@@ -47,8 +48,6 @@ const AppSelectors = {
         }
         return wayPoints;
     }
-
-
 };
 
-module.exports = AppSelectors;
+export default AppSelectors;

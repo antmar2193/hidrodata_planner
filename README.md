@@ -1,20 +1,46 @@
-# Route Planner using Google Maps, built with React JS, Redux and Immutable.js
+# Hidrodata Route Planner
 
-**[Route Planner](http://veerasundar.com/route-planner)** is a simple app that helps you to plan your travel routes.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-* Add upto 8 way points between start and end destinations of your route.
-* See distance and time details for each way points and whole route.
+## Available Scripts
 
-## How to run locally?
+In the project directory, you can run:
 
-1. Clone and cd into the repo.
-2. Run `npm install` to download dependencies.
-3. Run `npm start` to start the development server.
-4. Open your browser and point to http://localhost:8080/
+### `yarn start`
 
-The application has a web pack dev server, so as you make your changes in your code, the changes will be immeditely reflected in your browser.
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-## Screenshot
+The page will reload if you make edits.\
+You will also see any lint errors in the console.
 
-[![Route Planner](http://veerasundar.com/route-planner/route-planner-screenshot-new.PNG)](http://veerasundar.com/route-planner)
+### `yarn test`
+
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+
+### `yarn build`
+
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
+
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
+
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+
+### `yarn eject`
+
+**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+
+If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+
+You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+
+### Manteiners
+- Rafael Sisto - rsisto@kreitech.com.uy
+- Antonio Malaquina - amalaquina@kreitech.com.uy
+- Sebastian barcelona - sbarcelona@kreitech.com.uy
 
